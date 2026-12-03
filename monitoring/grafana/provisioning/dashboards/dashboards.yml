@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: 'Peraon'
+    orgId: 1
+    folder: 'Peraon 制造管理平台'
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 30
+    options:
+      path: /var/lib/grafana/dashboards

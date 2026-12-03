@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="commons-chain" />
+        <module name="commons-beanutils (1)" />
+        <module name="commons-io (1)" />
+        <module name="commons-beanutils (3)" />
+        <module name="commons-io (3)" />
+        <module name="xml-apis" />
+        <module name="commons-io (5)" />
+        <module name="classworlds" />
+        <module name="commons-codec (2)" />
+        <module name="logkit" />
+        <module name="avalon-framework" />
+        <module name="commons-io" />
+        <module name="dom4j" />
+        <module name="commons-lang" />
+        <module name="commons-collections (1)" />
+        <module name="commons-collections (5)" />
+        <module name="commons-codec" />
+        <module name="commons-collections (3)" />
+        <module name="commons-logging (2)" />
+        <module name="commons-logging" />
+        <module name="peraon-platform" />
+        <module name="commons-logging (4)" />
+        <module name="aopalliance" />
+        <module name="log4j" />
+        <module name="junit" />
+        <module name="commons-beanutils (2)" />
+        <module name="commons-io (2)" />
+        <module name="commons-io (4)" />
+        <module name="commons-codec (1)" />
+        <module name="commons-digester (1)" />
+        <module name="commons-collections" />
+        <module name="xml-apis (1)" />
+        <module name="commons-beanutils" />
+        <module name="oro" />
+        <module name="xml-apis-ext" />
+        <module name="commons-collections (4)" />
+        <module name="commons-collections (2)" />
+        <module name="commons-logging (3)" />
+        <module name="commons-codec (3)" />
+        <module name="commons-logging (1)" />
+        <module name="commons-digester" />
+        <module name="commons-logging (5)" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="commons-codec (4)" options="-proc:none" />
+      <module name="commons-codec (5)" options="-proc:none" />
+      <module name="commons-codec (6)" options="-proc:none" />
+      <module name="commons-io (6)" options="-proc:none" />
+      <module name="commons-io (7)" options="-proc:none" />
+      <module name="commons-logging (6)" options="-proc:none" />
+      <module name="commons-logging (7)" options="-proc:none" />
+      <module name="peraon-platform" options="-parameters" />
+    </option>
+  </component>
+</project>

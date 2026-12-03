@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: peraon-platform
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/peraon}
+    username: ${DATABASE_USER:peraon}
+    password: ${DATABASE_PASSWORD:}
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: 2s
+  rabbitmq:
+    host: ${SPRING_RABBITMQ_HOST:localhost}
+    port: ${SPRING_RABBITMQ_PORT:5672}
+    username: ${SPRING_RABBITMQ_USERNAME:peraon}
+    password: ${SPRING_RABBITMQ_PASSWORD:peraon_mq_pass}
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 26MB
+  mvc:
+    problemdetails:
+      enabled: false
+server:
+  forward-headers-strategy: framework
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  metrics:
+    tags:
+      application: peraon-platform
+platform:
+  bootstrap:
+    username: ${PLATFORM_ADMIN_USERNAME:admin}
+    password: ${PLATFORM_ADMIN_PASSWORD:}
+  demo:
+    enabled: ${PLATFORM_DEMO_ENABLED:false}
+    password: ${PLATFORM_DEMO_PASSWORD:}
+  session:
+    secure: ${PLATFORM_SECURE_COOKIE:false}
+  files: ${PLATFORM_FILES:.local/files}
+  ai:
+    base-url: ${AI_BASE_URL:}
+    api-key: ${AI_API_KEY:}
+    chat-model: ${AI_CHAT_MODEL:}
+    embedding-model: ${AI_EMBEDDING_MODEL:}

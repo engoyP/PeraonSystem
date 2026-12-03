@@ -1,0 +1,7 @@
+.git
+.env
+.local
+.verify
+**/node_modules
+**/dist
+**/target
